@@ -1,0 +1,304 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinat - Cimol Nikmat & Gurih</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#E63946',
+                            orange: '#FFB703',
+                            dark: '#1D3557',
+                            light: '#F8F9FA'
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-brand-light text-slate-800 antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <span class="bg-brand-red text-white font-extrabold text-2xl px-3 py-1 rounded-xl tracking-wider shadow-md">CINAT</span>
+                    <span class="text-xs font-semibold text-brand-dark uppercase tracking-widest hidden sm:inline-block">Cimol Nikmat</span>
+                </div>
+
+                <!-- Nav Menu Desktop -->
+                <nav class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="text-slate-600 hover:text-brand-red transition">Beranda</a>
+                    <a href="#keunggulan" class="text-slate-600 hover:text-brand-red transition">Keunggulan</a>
+                    <a href="#menu" class="text-slate-600 hover:text-brand-red transition">Menu</a>
+                    <a href="#testimoni" class="text-slate-600 hover:text-brand-red transition">Testimoni</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <a href="#order" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-brand-red hover:bg-red-600 text-white font-semibold rounded-full shadow-lg shadow-red-200 transition transform hover:-translate-y-0.5">
+                    <i data-feather="shopping-bag" class="w-4 h-4 mr-2"></i> Pesan Sekarang
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-slate-600 focus:outline-none">
+                        <i data-feather="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-4 pt-2 pb-6 space-y-3">
+            <a href="#home" class="block text-slate-600 hover:text-brand-red py-2">Beranda</a>
+            <a href="#keunggulan" class="block text-slate-600 hover:text-brand-red py-2">Keunggulan</a>
+            <a href="#menu" class="block text-slate-600 hover:text-brand-red py-2">Menu</a>
+            <a href="#testimoni" class="block text-slate-600 hover:text-brand-red py-2">Testimoni</a>
+            <a href="#order" class="block w-full text-center py-3 bg-brand-red text-white font-semibold rounded-xl">Pesan Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-gradient-to-b from-orange-50/50 to-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="space-y-6 text-center md:text-left">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold bg-orange-100 text-amber-800">
+                        🔥 Cimol Bojot & Lumer Hits
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                        Sensasi Kenikmatan <span class="text-brand-red">Cimol Cinat</span> yang Bikin Nagih!
+                    </h1>
+                    <p class="text-lg text-slate-600 max-w-xl mx-auto md:mx-0">
+                        Tekstur garing di luar, kenyal di dalam, dengan bumbu rempah melimpah yang siap menggoyang lidahmu kapan saja.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
+                        <a href="https://wa.me/6281234567890?text=Halo%20Cinat,%20saya%20mau%20pesan%20cimol" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-brand-red hover:bg-red-600 text-white font-semibold rounded-full shadow-lg shadow-red-200 transition transform hover:-translate-y-1">
+                            <i data-feather="message-circle" class="w-5 h-5 mr-2"></i> Pesan via WhatsApp
+                        </a>
+                        <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 bg-white border-2 border-slate-200 hover:border-brand-red text-slate-700 hover:text-brand-red font-semibold rounded-full transition">
+                            Lihat Menu
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image Placeholder -->
+                <div class="relative flex justify-center">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-brand-orange to-brand-red rounded-full opacity-20 blur-2xl"></div>
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="Cimol Cinat" class="relative rounded-3xl shadow-2xl object-cover w-full max-w-md h-96 transform hover:scale-105 transition duration-500">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Keunggulan -->
+    <section id="keunggulan" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">Mengapa Memilih Cinat?</h2>
+                <p class="mt-4 text-lg text-slate-600">Kualitas dan rasa selalu jadi prioritas utama kami.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-red-100 text-brand-red rounded-xl flex items-center justify-center mb-6">
+                        <i data-feather="check-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Bahan Berkualitas</h3>
+                    <p class="text-slate-600">Dibuat dari tepung tapioka pilihan dan bumbu alami tanpa bahan pengawet berbahaya.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-amber-100 text-brand-orange rounded-xl flex items-center justify-center mb-6">
+                        <i data-feather="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Selalu Dibuat Fresh</h3>
+                    <p class="text-slate-600">Cimol digoreng secara mendadak begitu pesanan masuk agar tetap renyah hangat saat sampai.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-2xl bg-brand-light border border-slate-100 hover:shadow-xl transition duration-300">
+                    <div class="w-12 h-12 bg-blue-100 text-brand-dark rounded-xl flex items-center justify-center mb-6">
+                        <i data-feather="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Aneka Varian Rasa</h3>
+                    <p class="text-slate-600">Mulai dari pedas gurih, balado pedas manis, hingga lumeran keju yang melimpah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Menu / Produk -->
+    <section id="menu" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-red font-semibold uppercase tracking-wider">Menu Favorit</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl mt-2">Pilihan Varian Cimol Cinat</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Item 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-300 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=600&q=80" alt="Cimol Bojot Pedas" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="bg-red-100 text-brand-red text-xs font-bold px-2.5 py-1 rounded-full">Best Seller</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-3">Cimol Bojot Pedas Daun Jeruk</h3>
+                            <p class="text-slate-600 text-sm mt-2">Cimol khas dengan guyuran minyak bawang gurih dan taburan cabai pedas beraroma daun jeruk.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 flex items-center justify-between mt-4">
+                        <span class="text-2xl font-extrabold text-slate-900">Rp 12.000</span>
+                        <a href="https://wa.me/6281234567890?text=Saya%20mau%20pesan%20Cimol%20Bojot%20Pedas" target="_blank" class="p-3 bg-brand-red text-white rounded-xl hover:bg-red-600 transition">
+                            <i data-feather="plus" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-300 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80" alt="Cimol Keju Lumer" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded-full">Favorit Anak</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-3">Cimol Isian Keju Lumer</h3>
+                            <p class="text-slate-600 text-sm mt-2">Isian keju mozarella melted di dalam yang meledak begitu digigit di mulut.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 flex items-center justify-between mt-4">
+                        <span class="text-2xl font-extrabold text-slate-900">Rp 15.000</span>
+                        <a href="https://wa.me/6289604304616?text=Saya%20mau%20pesan%20Cimol%20Keju%20Lumer" target="_blank" class="p-3 bg-brand-red text-white rounded-xl hover:bg-red-600 transition">
+                            <i data-feather="plus" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition duration-300 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" alt="Cimol Balado" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded-full">Klasik</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-3">Cimol Bumbu Balado & Jagung</h3>
+                            <p class="text-slate-600 text-sm mt-2">Perpaduan bumbu tabur balado gurih manis dan rasa jagung bakar yang nikmat.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 flex items-center justify-between mt-4">
+                        <span class="text-2xl font-extrabold text-slate-900">Rp 10.000</span>
+                        <a href="https://wa.me/6289604304616?text=Saya%20mau%20pesan%20Cimol%20Balado" target="_blank" class="p-3 bg-brand-red text-white rounded-xl hover:bg-red-600 transition">
+                            <i data-feather="plus" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section id="testimoni" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-slate-900 sm:text-4xl">Apa Kata Pelanggan Cinat?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="flex items-center space-x-1 text-amber-400 mb-3">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-slate-700 italic">"Cimol bojotnya enak banget, minyak bawangnya berasa dan nggak bikin enek. Pasti bakal langganan!"</p>
+                    <div class="mt-4 font-bold text-slate-900">— Sarah, Bandung</div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div class="flex items-center space-x-1 text-amber-400 mb-3">
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                        <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-slate-700 italic">"Kejunya beneran lumer parah pas dimakan pas hangat. Pengiriman juga cepat!"</p>
+                    <div class="mt-4 font-bold text-slate-900">— Budi, Jakarta</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Order Section -->
+    <footer id="order" class="bg-slate-900 text-white pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-12 border-b border-slate-800">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <span class="bg-brand-red text-white font-extrabold text-2xl px-3 py-1 rounded-xl tracking-wider">CINAT</span>
+                    <p class="text-slate-400 text-sm">Pelopor cimol renyah & lumer berkualitas tinggi di Indonesia. Menyajikan kehangatan di setiap gigitan.</p>
+                </div>
+
+                <!-- Contact & Hours -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Jam Operasional</h4>
+                    <p class="text-slate-400 text-sm">Senin - Minggu: 10.00 - 21.00 WIB</p>
+                    <p class="text-slate-400 text-sm mt-2">Menerima pesanan partai besar & acara pesta.</p>
+                </div>
+
+                <!-- Order Link -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Pesan Langsung</h4>
+                    <p class="text-slate-400 text-sm mb-4">Klik tombol di bawah untuk langsung terhubung dengan admin via WhatsApp.</p>
+                    <a href="https://wa.me/6289604304616?text=Halo%20Cinat,%20saya%20mau%20order" target="_blank" class="inline-flex items-center px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-semibold transition">
+                        <i data-feather="phone" class="w-4 h-4 mr-2"></i> Hubungi Admin WA
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-slate-500 text-sm">
+                &copy; 2026 Cinat Cimol Indonesia. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Feather Icons Script Init -->
+    <script>
+        feather.replace();
+
+        // Simple Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

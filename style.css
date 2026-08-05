@@ -1,0 +1,29 @@
+/* style.css */
+
+/* Custom Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #E63946;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d62828;
+}
+
+/* Custom Utilities / Animation Tweaks */
+.shadow-custom {
+    box-shadow: 0 10px 30px -10px rgba(230, 57, 70, 0.2);
+}
